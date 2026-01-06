@@ -40,7 +40,7 @@
     "typescript": "5.0.4"
   },
   "dependencies": {
-    "axios": "0.29.0",
+    "axios": "0.30.2",
     "ethers": "6.7.0",
     "isomorphic-ws": "^5.0.0",
     "ws": "^8.18.0"
